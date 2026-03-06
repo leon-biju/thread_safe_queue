@@ -2,6 +2,7 @@ cmake_minimum_required(VERSION 4.1)
 project(thread_safe_queue)
 
 set(CMAKE_CXX_STANDARD 23)
+set(CMAKE_CXX_FLAGS "${CMAKE_CXX_FLAGS} -fsanitize=thread")
 
 include(FetchContent)
 
